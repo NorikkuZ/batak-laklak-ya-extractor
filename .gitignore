@@ -1,0 +1,22 @@
+# File PDF besar & ratusan foto halaman mentah
+*.pdf
+page_*.jpg
+contoh*
+
+# Folder kerja sementara & pengecekan
+_kandidat_ya/
+cek_kotak_merah/
+ragu_Ya/
+.github/
+
+# Template dari pustaha lain
+template_ya*.
+
+# Cache Python
+__pycache__/
+*.pyc
+.venv/
+
+# Catatan: hasil_crop_Ya/ sengaja TIDAK di-ignore di sini 
+# karena 358 gambar kecil (~7 MB total) masih sangat ringan dan aman ikut masuk GitHub!
+# Kalau tidak mau upload 358 gambar hasil_crop_Ya, tinggal tambahkan baris: hasil_crop_Ya/
